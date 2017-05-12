@@ -1,14 +1,16 @@
-https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-external-config.html
+https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-external-config.html  
 
-http://www.fortisfio.com/yaml-file-mapping-values-to-object-list-with-spring-boot/
+http://www.fortisfio.com/yaml-file-mapping-values-to-object-list-with-spring-boot/  
 YAML file : mapping values to Object list with Spring Boot
 
-https://dzone.com/articles/read-yaml-in-java-with-jackson
+https://dzone.com/articles/read-yaml-in-java-with-jackson  
 Read YAML in Java with Jackson
 
 
-http://www.programcreek.com/java-api-examples/index.php?source_dir=KitchenSink-master/Java/Spring/boot/spring-boot-demo-yaml/src/main/java/szaq/spring/boot/ApplicationConfig.java
-How to use YamlPropertySourceLoader, to make the @value enable in SpringBoot.
+http://www.programcreek.com/java-api-examples/index.php?source_dir=KitchenSink-master/Java/Spring/boot/spring-boot-demo-yaml/src/main/java/szaq/spring/boot/ApplicationConfig.java  
+How to use YamlPropertySourceLoader, to make the @value enable in SpringBoot.``
+
+```
 package szaq.spring.boot;
  
 import java.io.IOException; 
@@ -43,3 +45,5 @@ public class ApplicationConfig {
   return applicationYamlPropertySource; 
  } 
 }
+
+```
