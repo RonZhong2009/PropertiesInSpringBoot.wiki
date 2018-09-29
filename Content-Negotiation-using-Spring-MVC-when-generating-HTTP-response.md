@@ -8,3 +8,20 @@ Spring supports a couple of conventions for selecting the format required: URL s
 * Finally the Accept HTTP header property is checked. This is how HTTP is actually defined to work, but, as previously mentioned, it can be problematic to use.
 The Java Configuration to set this up, looks like this. Simply customize the predefined content negotiation manager via its configurer. Note the MediaType helper class has predefined constants for most well-known media-types.
 
+
+   @Override
+   public void configureContentNegotiation(ContentNegotiationConfigurer configurer) {
+       configurer.favorPathExtension(false).
+       favorParameter(false).
+       ignoreAcceptHeader(true).
+       useJaf(false).
+       defaultContentType(MediaType.APPLICATION_JSON);
+   }
+
+* Add a path extension (suffix) in the URL.
+--->favorPathExtension(false).
+===>useJaf(true/false) ----> Jaf  means "The suffix to media-type mapping is automatically defined via the JavaBeans Activation Framework".
+* A URL parameter like this: http://myserver/myapp/accounts/list?format=xls. 
+--->favorParameter(false)
+* Finally the Accept HTTP header property is checked.
+--->ignoreAcceptHeader(true)
