@@ -10,12 +10,12 @@ from **https://spring.io/blog/2013/05/11/content-negotiation-using-spring-mvc **
 
 `
    @Override
-   public void configureContentNegotiation(ContentNegotiationConfigurer configurer) {
-       configurer.favorPathExtension(false).
-       favorParameter(false).
-       ignoreAcceptHeader(true).
-       useJaf(false).
-       defaultContentType(MediaType.APPLICATION_JSON);
+   public void configureContentNegotiation(ContentNegotiationConfigurer configurer) {  
+       configurer.favorPathExtension(false).  
+       favorParameter(false).  
+       ignoreAcceptHeader(true).  
+       useJaf(false).  
+       defaultContentType(MediaType.APPLICATION_JSON);  
    }
 `
 * Add a path extension (suffix) in the URL.
